@@ -455,13 +455,13 @@
         "aum": 107.19
     },
     {
-        "ticker": "BIB",
-        "display_name": "ProShares Ultra Nasdaq Biotechnology",
+        "ticker": "RXL",
+        "display_name": "ProShares Ultra Health Care",
         "aum": 105.91
     },
     {
-        "ticker": "RXL",
-        "display_name": "ProShares Ultra Health Care",
+        "ticker": "BIB",
+        "display_name": "ProShares Ultra Nasdaq Biotechnology",
         "aum": 105.91
     },
     {
@@ -1145,13 +1145,13 @@
         "aum": 16.67
     },
     {
-        "ticker": "BTCL",
-        "display_name": "T-Rex 2X Long Bitcoin Daily Target ETF",
+        "ticker": "HIBS",
+        "display_name": "Direxion Daily S&P 500 High Beta Bear 3X Shares",
         "aum": 16.61
     },
     {
-        "ticker": "HIBS",
-        "display_name": "Direxion Daily S&P 500 High Beta Bear 3X Shares",
+        "ticker": "BTCL",
+        "display_name": "T-Rex 2X Long Bitcoin Daily Target ETF",
         "aum": 16.61
     },
     {
@@ -1675,13 +1675,13 @@
         "aum": 4.29
     },
     {
-        "ticker": "QQXL",
-        "display_name": "ProShares Ultra QQQ TOP 30",
+        "ticker": "IONZ",
+        "display_name": "Defiance Daily Target 2X Short IONQ ETF",
         "aum": 4.28
     },
     {
-        "ticker": "IONZ",
-        "display_name": "Defiance Daily Target 2X Short IONQ ETF",
+        "ticker": "QQXL",
+        "display_name": "ProShares Ultra QQQ TOP 30",
         "aum": 4.28
     },
     {
@@ -1720,13 +1720,13 @@
         "aum": 4.01
     },
     {
-        "ticker": "EOSU",
-        "display_name": "T-Rex 2X Long Eose Daily Target ETF",
+        "ticker": "UNX",
+        "display_name": "Tradr 2X Long U Daily ETF",
         "aum": 3.88
     },
     {
-        "ticker": "UNX",
-        "display_name": "Tradr 2X Long U Daily ETF",
+        "ticker": "EOSU",
+        "display_name": "T-Rex 2X Long Eose Daily Target ETF",
         "aum": 3.88
     },
     {
@@ -1765,13 +1765,13 @@
         "aum": 3.45
     },
     {
-        "ticker": "PLU",
-        "display_name": "Defiance Daily Target 2X Long PL ETF",
+        "ticker": "PALD",
+        "display_name": "Direxion Daily PANW Bear 1X Shares",
         "aum": 3.43
     },
     {
-        "ticker": "PALD",
-        "display_name": "Direxion Daily PANW Bear 1X Shares",
+        "ticker": "PLU",
+        "display_name": "Defiance Daily Target 2X Long PL ETF",
         "aum": 3.43
     },
     {
@@ -1785,13 +1785,13 @@
         "aum": 3.29
     },
     {
-        "ticker": "TTXU",
-        "display_name": "Direxion Daily Technology Top 5 Bull 2X ETF",
+        "ticker": "TSMZ",
+        "display_name": "Direxion Daily TSM Bear 1X Shares",
         "aum": 3.15
     },
     {
-        "ticker": "TSMZ",
-        "display_name": "Direxion Daily TSM Bear 1X Shares",
+        "ticker": "TTXU",
+        "display_name": "Direxion Daily Technology Top 5 Bull 2X ETF",
         "aum": 3.15
     },
     {
@@ -1920,11 +1920,6 @@
         "aum": 1.97
     },
     {
-        "ticker": "PATX",
-        "display_name": "Tradr 2X Long PATH Daily ETF",
-        "aum": 1.94
-    },
-    {
         "ticker": "TSXD",
         "display_name": "Direxion Daily Semiconductors Top 5 Bear 2X ETF",
         "aum": 1.94
@@ -1932,6 +1927,11 @@
     {
         "ticker": "CONX",
         "display_name": "Direxion Daily COIN Bull 2X ETF",
+        "aum": 1.94
+    },
+    {
+        "ticker": "PATX",
+        "display_name": "Tradr 2X Long PATH Daily ETF",
         "aum": 1.94
     },
     {
@@ -1955,13 +1955,13 @@
         "aum": 1.83
     },
     {
-        "ticker": "QCMD",
-        "display_name": "Direxion Daily QCOM Bear 1X Shares",
+        "ticker": "BIS",
+        "display_name": "ProShares UltraShort Nasdaq Biotechnology",
         "aum": 1.61
     },
     {
-        "ticker": "BIS",
-        "display_name": "ProShares UltraShort Nasdaq Biotechnology",
+        "ticker": "QCMD",
+        "display_name": "Direxion Daily QCOM Bear 1X Shares",
         "aum": 1.61
     },
     {
@@ -2065,6 +2065,116 @@
         "aum": 0.23
     },
     {
+        "ticker": "MDBX",
+        "display_name": "MDBX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "BULX",
+        "display_name": "BULX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "BU",
+        "display_name": "BU",
+        "aum": 0.0
+    },
+    {
+        "ticker": "SNPX",
+        "display_name": "SNPX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "LMTS",
+        "display_name": "LMTS",
+        "aum": 0.0
+    },
+    {
+        "ticker": "BOED",
+        "display_name": "BOED",
+        "aum": 0.0
+    },
+    {
+        "ticker": "HLXX",
+        "display_name": "HLXX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "XOMZ",
+        "display_name": "XOMZ",
+        "aum": 0.0
+    },
+    {
+        "ticker": "COHX",
+        "display_name": "Tradr 2X Long COHR Daily ETF",
+        "aum": 0.0
+    },
+    {
+        "ticker": "ENPX",
+        "display_name": "ENPX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "MPL",
+        "display_name": "MPL",
+        "aum": 0.0
+    },
+    {
+        "ticker": "REKT",
+        "display_name": "REKT",
+        "aum": 0.0
+    },
+    {
+        "ticker": "SRPU",
+        "display_name": "SRPU",
+        "aum": 0.0
+    },
+    {
+        "ticker": "SMQ",
+        "display_name": "SMQ",
+        "aum": 0.0
+    },
+    {
+        "ticker": "AXPG",
+        "display_name": "AXPG",
+        "aum": 0.0
+    },
+    {
+        "ticker": "ZETX",
+        "display_name": "ZETX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "PAAU",
+        "display_name": "PAAU",
+        "aum": 0.0
+    },
+    {
+        "ticker": "NNEX",
+        "display_name": "NNEX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "ELIS",
+        "display_name": "ELIS",
+        "aum": 0.0
+    },
+    {
+        "ticker": "CVNX",
+        "display_name": "CVNX",
+        "aum": 0.0
+    },
+    {
+        "ticker": "ETRL",
+        "display_name": "ETRL",
+        "aum": 0.0
+    },
+    {
+        "ticker": "ABNG",
+        "display_name": "ABNG",
+        "aum": 0.0
+    },
+    {
         "ticker": "VOYX",
         "display_name": "VOYX",
         "aum": 0.0
@@ -2075,8 +2185,8 @@
         "aum": 0.0
     },
     {
-        "ticker": "ETRL",
-        "display_name": "ETRL",
+        "ticker": "DOGD",
+        "display_name": "DOGD",
         "aum": 0.0
     },
     {
@@ -2085,53 +2195,8 @@
         "aum": 0.0
     },
     {
-        "ticker": "HOOZ",
-        "display_name": "HOOZ",
-        "aum": 0.0
-    },
-    {
-        "ticker": "SRPU",
-        "display_name": "SRPU",
-        "aum": 0.0
-    },
-    {
         "ticker": "LCDL",
         "display_name": "LCDL",
-        "aum": 0.0
-    },
-    {
-        "ticker": "REKT",
-        "display_name": "REKT",
-        "aum": 0.0
-    },
-    {
-        "ticker": "AXPG",
-        "display_name": "AXPG",
-        "aum": 0.0
-    },
-    {
-        "ticker": "NNEX",
-        "display_name": "NNEX",
-        "aum": 0.0
-    },
-    {
-        "ticker": "SNPX",
-        "display_name": "SNPX",
-        "aum": 0.0
-    },
-    {
-        "ticker": "XRPK",
-        "display_name": "XRPK",
-        "aum": 0.0
-    },
-    {
-        "ticker": "ABNG",
-        "display_name": "ABNG",
-        "aum": 0.0
-    },
-    {
-        "ticker": "BU",
-        "display_name": "BU",
         "aum": 0.0
     },
     {
@@ -2140,68 +2205,13 @@
         "aum": 0.0
     },
     {
-        "ticker": "ELIS",
-        "display_name": "ELIS",
+        "ticker": "XRPK",
+        "display_name": "XRPK",
         "aum": 0.0
     },
     {
-        "ticker": "PAAU",
-        "display_name": "PAAU",
-        "aum": 0.0
-    },
-    {
-        "ticker": "COHX",
-        "display_name": "Tradr 2X Long COHR Daily ETF",
-        "aum": 0.0
-    },
-    {
-        "ticker": "BOED",
-        "display_name": "BOED",
-        "aum": 0.0
-    },
-    {
-        "ticker": "BULX",
-        "display_name": "BULX",
-        "aum": 0.0
-    },
-    {
-        "ticker": "HLXX",
-        "display_name": "HLXX",
-        "aum": 0.0
-    },
-    {
-        "ticker": "FRDD",
-        "display_name": "FRDD",
-        "aum": 0.0
-    },
-    {
-        "ticker": "ENPX",
-        "display_name": "ENPX",
-        "aum": 0.0
-    },
-    {
-        "ticker": "FRDU",
-        "display_name": "FRDU",
-        "aum": 0.0
-    },
-    {
-        "ticker": "XOMZ",
-        "display_name": "XOMZ",
-        "aum": 0.0
-    },
-    {
-        "ticker": "SMQ",
-        "display_name": "SMQ",
-        "aum": 0.0
-    },
-    {
-        "ticker": "BRKD",
-        "display_name": "BRKD",
-        "aum": 0.0
-    },
-    {
-        "ticker": "CVNX",
-        "display_name": "CVNX",
+        "ticker": "SOLX",
+        "display_name": "SOLX",
         "aum": 0.0
     },
     {
@@ -2210,33 +2220,23 @@
         "aum": 0.0
     },
     {
-        "ticker": "MDBX",
-        "display_name": "MDBX",
+        "ticker": "BRKD",
+        "display_name": "BRKD",
         "aum": 0.0
     },
     {
-        "ticker": "LMTS",
-        "display_name": "LMTS",
+        "ticker": "FRDU",
+        "display_name": "FRDU",
         "aum": 0.0
     },
     {
-        "ticker": "ZETX",
-        "display_name": "ZETX",
+        "ticker": "FRDD",
+        "display_name": "FRDD",
         "aum": 0.0
     },
     {
-        "ticker": "DOGD",
-        "display_name": "DOGD",
-        "aum": 0.0
-    },
-    {
-        "ticker": "MPL",
-        "display_name": "MPL",
-        "aum": 0.0
-    },
-    {
-        "ticker": "SOLX",
-        "display_name": "SOLX",
+        "ticker": "HOOZ",
+        "display_name": "HOOZ",
         "aum": 0.0
     }
 ]
